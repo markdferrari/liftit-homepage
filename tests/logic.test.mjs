@@ -106,3 +106,48 @@ test("count guide visits without recording exercise names", () => {
     );
   }
 });
+
+test("CloudFront JS 2.0 rejects for-of even inside an unused redirect branch", async () => {
+  const { default: ts } = await import("typescript");
+  const source = ts.createSourceFile(
+    "viewer-request.js",
+    readFileSync("viewer-request.txt", "utf8"),
+    ts.ScriptTarget.Latest,
+  );
+  function check(node) {
+    assert.equal(
+      ts.isForOfStatement(node),
+      false,
+      "CloudFront cannot parse for-of",
+    );
+    ts.forEachChild(node, check);
+  }
+  check(source);
+});
+
+test("nested page requests use the flat Next.js export before SST appends /index.html", () => {
+  const code = readFileSync("viewer-request.txt", "utf8");
+  for (const uri of [
+    "/exercises/barbell-bench-press",
+    "/tools/plate-calculator",
+    "/tools/plate-calculator/",
+    "/tools/plate-calculator.html",
+    "/exercises/barbell-bench-press.txt",
+    "/_next/static/app.js",
+    "/exercises",
+  ]) {
+    const request = { uri, headers: { host: { value: "www.liftit.fit" } } };
+    runInNewContext(`(function(){${code}})()`, { event: { request } });
+    const expected = {
+      "/exercises/barbell-bench-press": "/exercises/barbell-bench-press.html",
+      "/tools/plate-calculator": "/tools/plate-calculator.html",
+      "/tools/plate-calculator/": "/tools/plate-calculator.html",
+    };
+    assert.equal(request.uri, expected[uri] ?? uri);
+  }
+  assert.equal(
+    edge("liftit.fit", "/tools/plate-calculator").response.headers.location
+      .value,
+    "https://www.liftit.fit/tools/plate-calculator",
+  );
+});
