@@ -16,16 +16,22 @@ export const metadata = pageMeta(
 
 const features = [
   {
+    href: "/progressive-overload-tracker",
+    action: "See how it works",
     icon: History,
     title: "Remember every set",
     text: "See your last weight and rep count as you lift. Open your workout history to compare volume across sessions.",
   },
   {
+    href: "/tools/workout-volume-calculator",
+    action: "Calculate volume",
     icon: Target,
     title: "Set weekly targets",
     text: "Choose how many sets to aim for each week. Check your progress before you decide what to train next.",
   },
   {
+    href: "/exercises",
+    action: "Explore exercises",
     icon: Users,
     title: "Start with a plan",
     text: "Pick a community workout or build your own from over 1,000 exercises with form guides.",
@@ -130,11 +136,17 @@ export default function Home() {
             <p className="eyebrow">Inside LiftIt</p>
             <h2>Your training week at a glance</h2>
             <div className="grid md:grid-cols-3 gap-8 mt-10">
-              {features.map(({ icon: Icon, title, text }) => (
+              {features.map(({ icon: Icon, title, text, href, action }) => (
                 <div key={title}>
                   <Icon className="accent" size={28} />
                   <h3>{title}</h3>
                   <p>{text}</p>
+                  <Link
+                    className="inline-flex gap-2 items-center mt-4 font-semibold"
+                    href={href}
+                  >
+                    {action} <ArrowRight size={16} />
+                  </Link>
                 </div>
               ))}
             </div>

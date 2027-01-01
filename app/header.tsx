@@ -44,6 +44,8 @@ export default function Header() {
           {Object.entries({
             Features: "/#features",
             Tools: "/tools",
+            Exercises: "/exercises",
+            Install: "/install",
             Pricing: "/#pricing",
             FAQ: "/#faq",
           }).map(([title, href]) => (

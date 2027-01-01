@@ -12,6 +12,18 @@ const tools = [
 const paths = [
   "/",
   "/privacy",
+  "/progressive-overload-tracker",
+  "/install",
+  "/exercises",
+  ...Array.from(
+    new Set(
+      [
+        ...read("out/exercises.html").matchAll(
+          /href="(\/exercises\/[a-z0-9-]+)"/g,
+        ),
+      ].map((m) => m[1]),
+    ),
+  ),
   "/terms",
   "/tools",
   ...tools.map((slug) => "/tools/" + slug),

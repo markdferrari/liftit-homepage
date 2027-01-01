@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Exercise releases belong in the shared media bucket.
+/public/exercises/
+/public/media/
+*.mp4
+*.blend*

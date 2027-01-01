@@ -629,3 +629,230 @@ footer {
     display: none;
   }
 }
+
+.library-controls,
+.library-controls label,
+.library-controls div,
+.movement-grid a {
+  display: flex;
+  align-items: center;
+}
+.library-controls {
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+  margin: 36px auto 24px;
+}
+.library-controls label {
+  padding: 0 14px;
+  gap: 10px;
+  background: #14151a;
+  border: 1px solid #34353b;
+  border-radius: 12px;
+  flex: 1 1 330px;
+  max-width: 480px;
+}
+.library-controls input {
+  padding: 14px 0;
+  width: 100%;
+  min-width: 0;
+  font-size: 16px;
+}
+.library-controls div {
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.library-controls button {
+  border: 1px solid var(--hairline);
+  padding: 9px 14px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.library-controls button[aria-pressed="true"] {
+  background: #dd1c30;
+  border-color: transparent;
+  color: white;
+}
+.movement-grid,
+.install-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 16px;
+}
+.movement-grid a,
+.install-grid article,
+.movement-detail aside,
+.session-pair {
+  background: #131419;
+  border: 1px solid var(--hairline);
+  border-radius: 16px;
+  padding: 16px;
+}
+.movement-grid a {
+  gap: 16px;
+  min-height: 118px;
+}
+.movement-grid a:hover {
+  border-color: var(--accent);
+}
+.movement-grid a svg {
+  margin-left: auto;
+  flex-shrink: 0;
+  align-self: start;
+}
+.movement-grid small {
+  font-weight: 650;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 11px;
+}
+.movement-grid strong {
+  display: block;
+  line-height: 1.2;
+  margin: 4px 0;
+  font-weight: 650;
+  font-size: 18px;
+  letter-spacing: -0.03em;
+}
+.movement-grid span,
+.movement-detail dt {
+  color: var(--muted-foreground);
+  font-size: 14px;
+}
+.movement-thumb {
+  width: 25%;
+  max-width: 92px;
+  border-radius: 10px;
+}
+.movement-detail,
+.overload {
+  display: grid;
+  grid-template-columns: minmax(300px, 40%) 1fr;
+  align-items: start;
+  gap: 6%;
+  margin-top: 36px;
+}
+.movement-player {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  background: #0a0a0c;
+}
+.movement-detail dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 12px;
+  padding: 10px;
+}
+.movement-detail dd {
+  text-align: right;
+  font-weight: 550;
+  font-size: 15px;
+}
+.movement-detail dd:first-letter {
+  text-transform: uppercase;
+}
+.steps {
+  counter-reset: step;
+  display: grid;
+  gap: 22px;
+  margin: 24px 0;
+  max-width: 700px;
+}
+.steps li {
+  position: relative;
+  padding-left: 44px;
+  min-height: 28px;
+  line-height: 1.65;
+  color: #dcdee5;
+}
+.steps li:before {
+  position: absolute;
+  left: 0;
+  counter-increment: step;
+  content: counter(step);
+  min-width: 28px;
+  line-height: 28px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: #ff6a74;
+  border-radius: 50%;
+  background: #fd43541c;
+}
+.install-grid {
+  margin-top: 45px;
+}
+.install-grid article {
+  padding: clamp(20px, 3vw, 40px);
+}
+.install-grid article a,
+.overload article a,
+.steps a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: white;
+}
+.overload {
+  margin-top: 0;
+  grid-template-columns: 1fr 32%;
+  align-items: center;
+}
+.overload img {
+  max-width: 280px;
+  width: 100%;
+  margin: auto;
+  border: 5px solid #363740;
+  border-radius: 14%/6.5%;
+}
+.overload article {
+  margin-top: 42px;
+  max-width: 600px;
+}
+.overload article > a {
+  display: inline-block;
+  margin-top: 20px;
+}
+.session-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-block: 20px;
+  color: var(--muted-foreground);
+  font-size: 14px;
+}
+.session-pair strong {
+  display: block;
+  color: white;
+  margin-block: 5px;
+  font-size: clamp(15px, 1.75vw, 22px);
+}
+.session-pair div:last-child strong {
+  color: var(--accent);
+}
+@media (max-width: 820px) {
+  .movement-detail,
+  .overload {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .movement-detail aside {
+    max-width: 480px;
+    width: 100%;
+    margin: auto;
+  }
+  .library-controls button {
+    padding-inline: 11px;
+  }
+  .library-controls label {
+    max-width: none;
+  }
+}
+@media (min-width: 821px) and (max-width: 980px) {
+  .topbar nav {
+    gap: 18px;
+  }
+}

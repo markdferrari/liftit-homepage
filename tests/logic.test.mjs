@@ -93,3 +93,16 @@ test("decimal bar loads don't show a false rounding warning", () => {
     side: [[20, 2]],
   });
 });
+test("count guide visits without recording exercise names", () => {
+  for (const page of [
+    "install",
+    "exercises",
+    "exercise-guide",
+    "progressive-overload-tracker",
+  ]) {
+    assert.equal(
+      edge("www.liftit.fit", "/_events/page_view/" + page).logs.length,
+      1,
+    );
+  }
+});
