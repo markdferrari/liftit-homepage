@@ -1,5 +1,7 @@
+import { Metrics } from "./metrics";
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { origin } from "./site";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -19,34 +21,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://liftit.fit"),
-  title: "LiftIt — Track Your Lifts. Beat your best.",
-  description:
-    "A high-performance, mobile-first workout tracker with ghost workout system for progressive overload. Track sets, reps, and volume. Beat your previous performance every session.",
-  keywords: [
-    "workout tracker",
-    "fitness",
-    "progressive overload",
-    "mobile",
-    "weightlifting",
-    "strength training",
-    "gym",
-  ],
-  openGraph: {
-    type: "website",
-    locale: "en_US",
-    url: "https://liftit.fit",
-    siteName: "LiftIt",
-    title: "LiftIt — Track Your Lifts. Beat your best.",
-    description:
-      "A high-performance, mobile-first workout tracker with ghost workout system for progressive overload.",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "LiftIt — Track Your Lifts. Beat your best.",
-    description:
-      "A high-performance, mobile-first workout tracker with ghost workout system for progressive overload.",
-  },
+  metadataBase: new URL(origin),
   icons: {
     icon: "/icon-192x192.png",
     apple: "/apple-touch-icon.png",
@@ -64,6 +39,7 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         {children}
+        <Metrics />
       </body>
     </html>
   );

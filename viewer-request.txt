@@ -1,0 +1,20 @@
+const req = event.request;
+if (req.headers.host.value === "liftit.fit") {
+  const pairs = [];
+  for (const key of Object.keys(req.querystring)) {
+    const item = req.querystring[key];
+    for (const param of item.multiValue || [item]) {
+      pairs.push(key + "=" + param.value);
+    }
+  }
+  const url = "https://www.liftit.fit" + req.uri + (pairs.length ? "?" + pairs.join("&") : "");
+  return { statusCode: 301, headers: { location: { value: url } } };
+}
+if (req.uri.startsWith("/_events/")) {
+  const name = req.uri.slice(9);
+  if (req.headers.host.value === "www.liftit.fit" && req.method === "GET" &&
+      /^(page_view|open_app_clicked|calculator_completed)\/(home|tools|one-rep-max-calculator|plate-calculator|workout-volume-calculator)$/.test(name)) {
+    console.log("liftit " + name);
+  }
+  return { statusCode: 204, headers: { "cache-control": { value: "no-store" } } };
+}

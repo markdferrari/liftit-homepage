@@ -37,3 +37,42 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 
 https://ssoins-6804ff71a827ca40.portal.eu-west-1.app.aws
+
+## Website validation
+
+Use Node 24 and Yarn Classic. Run `yarn build && yarn test` so the page tests
+inspect a fresh static export. Run `yarn lint` and `yarn tsc --noEmit` as well.
+The build needs Google Fonts access. For just the calculator and CloudFront
+checks, run `node --test --test-isolation=none tests/logic.test.mjs`.
+
+## Search and engagement
+
+The 3–30 December 2026 Search Console web export reported 361 impressions,
+8 clicks and 2.22% CTR across the property. The www homepage received 7 of
+the 8 clicks. Compare successive 28-day windows and filter by hostname to
+separate the marketing site from app.liftit.fit.
+
+After deployment, verify the apex redirect with a campaign URL and inspect
+the homepage and each calculator in Search Console. Submit
+[the sitemap](https://www.liftit.fit/sitemap.xml) and check the selected canonicals.
+
+The SST viewer request function handles the redirect and counts website
+events on www. The site sends only an action and page label. It omits
+credentials, referrer, query strings and form values. Do Not Track and Global
+Privacy Control suppress these requests. Check the [CloudFront function logs](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/edge-functions-logs.html)
+in us-east-1 for the deployed request function. Run this CloudWatch Logs
+Insights query with the same date range used in Search Console.
+
+```
+fields @message
+| parse @message /liftit (?<action>[a-z_]+)\/(?<page>[a-z-]+)/
+| filter ispresent(action)
+| stats count(*) as events by page, action
+| sort events desc
+```
+
+Compare `open_app_clicked` and `calculator_completed` with `page_view` for
+each page. These are approximate event counts across all traffic. Repeated
+actions count separately, automated requests can inflate totals and delivery
+is best effort. App opens, installs and sign-ups cannot be verified from
+website clicks alone. Local static hosting does not execute CloudFront code.
