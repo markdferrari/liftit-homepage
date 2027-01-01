@@ -8,6 +8,9 @@ export default function Footer() {
         <Link href="/" className="font-bold text-white">
           LiftIt.fit
         </Link>
+        <Link href="/exercises">Exercises</Link>
+        <Link href="/progressive-overload-tracker">Progressive overload</Link>
+        <Link href="/install">Install</Link>
         <Link href="/tools">Free tools</Link>
         <a href={appUrl}>Open app</a>
         <Link href="/privacy">Privacy</Link>

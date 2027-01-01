@@ -76,3 +76,30 @@ each page. These are approximate event counts across all traffic. Repeated
 actions count separately, automated requests can inflate totals and delivery
 is best effort. App opens, installs and sign-ups cannot be verified from
 website clicks alone. Local static hosting does not execute CloudFront code.
+
+## Exercise guides and local playback
+
+The static site includes `/progressive-overload-tracker`, `/install`,
+`/exercises` and one page per entry in `app/exercises/guides.json`.
+Guide IDs match the app catalogue and studio. Keep the text and stable IDs
+in this repository. Never copy binaries into public or the static export.
+
+To preview approved media with the two repositories checked out side by side,
+run the following in a separate terminal from the homepage repository.
+
+```sh
+python3 -B ../liftit-app/scripts/exercise_media.py --preview
+```
+
+Keep the process running and set `NEXT_PUBLIC_EXERCISE_MANIFEST` in
+`.env.development.local` to `http://127.0.0.1:4174/` followed by the
+printed manifest key. Restart `yarn dev` and open
+[the exercise library](http://localhost:3000/exercises). The local host is
+allowed only in development on this computer. The site still serves the
+text guides without a manifest.
+
+For production, set the same HTTPS CloudFront manifest URL in the website
+and app builds. See the shared infrastructure runbook in the AWS repository
+at `media/README.md`. Verify the posters, video range responses and both sites
+before switching releases. The website counts visits to individual guides
+under one generic label and does not send exercise names to the event endpoint.

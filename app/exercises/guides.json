@@ -1,0 +1,377 @@
+[
+  {
+    "id": "Barbell_Bench_Press_-_Medium_Grip",
+    "slug": "barbell-bench-press",
+    "name": "Barbell bench press",
+    "group": "Chest",
+    "equipment": "Barbell and flat bench",
+    "primary": "chest",
+    "secondary": ["shoulders", "triceps"],
+    "steps": [
+      "Lie with your eyes under the bar and your hands slightly wider than your shoulders.",
+      "Settle your shoulder blades against the bench before lifting the bar from the rack.",
+      "Keep your feet planted. Lower the bar toward your chest, then press it back over your shoulders."
+    ],
+    "tip": "Keep your hips on the bench and avoid bouncing the bar off your chest."
+  },
+  {
+    "id": "Pushups",
+    "slug": "push-up",
+    "name": "Push-up",
+    "group": "Chest",
+    "equipment": "Bodyweight",
+    "primary": "chest",
+    "secondary": ["shoulders", "triceps"],
+    "steps": [
+      "Place your hands just outside shoulder width and extend your legs behind you.",
+      "Brace your torso so your chest and hips move together.",
+      "Hold a straight line from head to heels. Lower your chest and press the floor away."
+    ],
+    "tip": "If your hips sag, try a higher hand position on a stable bench."
+  },
+  {
+    "id": "Dumbbell_Bench_Press",
+    "slug": "dumbbell-bench-press",
+    "name": "Dumbbell bench press",
+    "group": "Chest",
+    "equipment": "Dumbbells and flat bench",
+    "primary": "chest",
+    "secondary": ["shoulders", "triceps"],
+    "steps": [
+      "Lie back with a dumbbell in each hand, palms facing forward.",
+      "Start above the shoulders with wrists stacked over elbows.",
+      "Lower both weights beside your chest, then press up."
+    ],
+    "tip": "Leave space between the weights at the top instead of knocking them together."
+  },
+  {
+    "id": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+    "slug": "incline-barbell-bench-press",
+    "name": "Incline barbell bench press",
+    "group": "Chest",
+    "equipment": "Barbell and incline bench",
+    "primary": "chest",
+    "secondary": ["shoulders", "triceps"],
+    "steps": [
+      "Position the incline bench so you can clear the hooks without reaching back.",
+      "Plant your feet and take an even grip just outside shoulder width.",
+      "Lower to the upper chest and press above the shoulders."
+    ],
+    "tip": "Keep your upper back in contact with the pad as you press."
+  },
+  {
+    "id": "Incline_Dumbbell_Press",
+    "slug": "incline-dumbbell-press",
+    "name": "Incline dumbbell press",
+    "group": "Chest",
+    "equipment": "Dumbbells and incline bench",
+    "primary": "chest",
+    "secondary": ["shoulders", "triceps"],
+    "steps": [
+      "Set the backrest to an incline and sit with the weights resting on your thighs.",
+      "Bring the weights to shoulder level as you settle against the pad.",
+      "Lower beside the upper chest and press the weights together."
+    ],
+    "tip": "Keep both forearms upright as you lower. Match the depth on each side."
+  },
+  {
+    "id": "Barbell_Deadlift",
+    "slug": "barbell-deadlift",
+    "name": "Barbell deadlift",
+    "group": "Back",
+    "equipment": "Barbell",
+    "primary": "lower back",
+    "secondary": ["glutes", "hamstrings", "quadriceps"],
+    "steps": [
+      "Stand with the bar over your midfoot and your feet about hip width apart.",
+      "Hinge back, bend your knees and grip just outside your legs. Take the slack out of the bar.",
+      "Brace and keep the bar close. Stand by extending your knees and hips, then hinge to lower."
+    ],
+    "tip": "Finish upright with the bar against your thighs. Avoid leaning back at the top."
+  },
+  {
+    "id": "Pullups",
+    "slug": "pull-up",
+    "name": "Pull-up",
+    "group": "Back",
+    "equipment": "Pull-up bar",
+    "primary": "lats",
+    "secondary": ["biceps", "middle back"],
+    "steps": [
+      "Use an overhand grip a little wider than shoulder width.",
+      "Let your feet clear the floor and steady your legs before starting.",
+      "Start from a steady hang. Pull your elbows down until your chin clears the bar, then lower under control."
+    ],
+    "tip": "Keep your legs quiet. A swing changes how much work your back does."
+  },
+  {
+    "id": "Bent_Over_Barbell_Row",
+    "slug": "bent-over-barbell-row",
+    "name": "Bent-over barbell row",
+    "group": "Back",
+    "equipment": "Barbell",
+    "primary": "middle back",
+    "secondary": ["biceps", "lats", "shoulders"],
+    "steps": [
+      "Hold the bar with an even overhand grip and soften your knees.",
+      "Push your hips back until the bar hangs below your shoulders.",
+      "Hold the hip hinge. Draw the bar toward your lower ribs, then extend your arms without lifting your torso."
+    ],
+    "tip": "Keep the angle of your chest steady as the bar moves."
+  },
+  {
+    "id": "Chin-Up",
+    "slug": "chin-up",
+    "name": "Chin-up",
+    "group": "Back",
+    "equipment": "Pull-up bar",
+    "primary": "lats",
+    "secondary": ["biceps", "forearms"],
+    "steps": [
+      "Face your palms towards you and take a comfortable grip on the bar.",
+      "Pull towards the bar with a narrow underhand grip.",
+      "Bring your chin above the bar, then lower to a steady hang with extended arms."
+    ],
+    "tip": "Lead with your elbows and keep your neck relaxed as your chin passes the bar."
+  },
+  {
+    "id": "Romanian_Deadlift",
+    "slug": "romanian-deadlift",
+    "name": "Romanian deadlift",
+    "group": "Legs",
+    "equipment": "Barbell",
+    "primary": "hamstrings",
+    "secondary": ["glutes", "lower back"],
+    "steps": [
+      "Start standing with the bar at your thighs, hands just outside your legs.",
+      "Push the hips back with soft knees and keep the bar close.",
+      "Keep your torso braced as you bring your hips forward to stand."
+    ],
+    "tip": "End the descent when your hips stop moving back. The bar does not need to reach the floor."
+  },
+  {
+    "id": "Barbell_Squat",
+    "slug": "barbell-squat",
+    "name": "Barbell squat",
+    "group": "Legs",
+    "equipment": "Barbell and rack",
+    "primary": "quadriceps",
+    "secondary": ["glutes", "hamstrings"],
+    "steps": [
+      "Set the hooks a little below shoulder height. Centre yourself under the bar.",
+      "Stand to clear the hooks, step back and settle into an even stance.",
+      "Brace with the bar across your upper back. Bend your hips and knees together, then stand tall."
+    ],
+    "tip": "Keep pressure through the whole foot and let your knees follow your toes."
+  },
+  {
+    "id": "Goblet_Squat",
+    "slug": "goblet-squat",
+    "name": "Goblet squat",
+    "group": "Legs",
+    "equipment": "Kettlebell",
+    "primary": "quadriceps",
+    "secondary": ["calves", "glutes"],
+    "steps": [
+      "Hold the sides of the handle with both hands. Set your feet just outside hip width.",
+      "Keep the kettlebell close to your chest.",
+      "Sit between your hips, bending both knees, then press through your feet to stand."
+    ],
+    "tip": "Keep your elbows pointing down so the weight stays near your body."
+  },
+  {
+    "id": "Front_Barbell_Squat",
+    "slug": "front-squat",
+    "name": "Front squat",
+    "group": "Legs",
+    "equipment": "Barbell and rack",
+    "primary": "quadriceps",
+    "secondary": ["calves", "glutes", "hamstrings"],
+    "steps": [
+      "Rest the bar across the fronts of your shoulders and stand to clear the hooks.",
+      "Cross your arms and keep your elbows high.",
+      "Take a short step back, bend your knees and hips together, then drive up to standing."
+    ],
+    "tip": "If your elbows drop, reset the bar on the shoulder shelf before another rep."
+  },
+  {
+    "id": "Dumbbell_Rear_Lunge",
+    "slug": "dumbbell-reverse-lunge",
+    "name": "Dumbbell reverse lunge",
+    "group": "Legs",
+    "equipment": "Dumbbells",
+    "primary": "quadriceps",
+    "secondary": ["glutes", "hamstrings"],
+    "steps": [
+      "Stand tall with a weight beside each thigh.",
+      "Keep your front foot flat and make room for the rear knee by stepping straight back.",
+      "Step back with one foot and lower the rear knee. Push through the front foot to stand. Alternate sides."
+    ],
+    "tip": "Leave some width between your feet for balance, as though standing on two tracks."
+  },
+  {
+    "id": "Standing_Dumbbell_Calf_Raise",
+    "slug": "standing-dumbbell-calf-raise",
+    "name": "Standing dumbbell calf raise",
+    "group": "Legs",
+    "equipment": "Dumbbells and step",
+    "primary": "calves",
+    "secondary": [],
+    "steps": [
+      "Stand with your heels clear of the edge of a stable low step.",
+      "Let the weights hang at your sides and hold your knees steady.",
+      "Rest the balls of your feet on the board. Rise onto your toes, pause, then slowly lower both heels."
+    ],
+    "tip": "Use a brief pause at the bottom to keep momentum out of the next rep."
+  },
+  {
+    "id": "Standing_Dumbbell_Press",
+    "slug": "standing-dumbbell-press",
+    "name": "Standing dumbbell press",
+    "group": "Shoulders",
+    "equipment": "Dumbbells",
+    "primary": "shoulders",
+    "secondary": ["triceps"],
+    "steps": [
+      "Stand with feet about hip width apart and a weight in each hand.",
+      "Stack your wrists over your elbows and brace your middle.",
+      "Start with the weights beside your head. Press overhead without leaning back, then lower to the start."
+    ],
+    "tip": "Keep your ribs over your pelvis so the last part of the press comes from your shoulders."
+  },
+  {
+    "id": "Side_Lateral_Raise",
+    "slug": "dumbbell-lateral-raise",
+    "name": "Dumbbell lateral raise",
+    "group": "Shoulders",
+    "equipment": "Dumbbells",
+    "primary": "shoulders",
+    "secondary": [],
+    "steps": [
+      "Stand with the weights by your thighs and palms facing in.",
+      "Settle your shoulders away from your ears and keep your torso still.",
+      "Keep a slight bend in your elbows. Lift the weights out to shoulder height and lower slowly."
+    ],
+    "tip": "Lead with your elbows without shrugging towards your ears."
+  },
+  {
+    "id": "Front_Dumbbell_Raise",
+    "slug": "dumbbell-front-raise",
+    "name": "Dumbbell front raise",
+    "group": "Shoulders",
+    "equipment": "Dumbbells",
+    "primary": "shoulders",
+    "secondary": [],
+    "steps": [
+      "Start with the weights at the front of your thighs, palms facing back.",
+      "Keep your elbows soft and return each weight slowly to your thigh.",
+      "Raise one arm at a time to shoulder height."
+    ],
+    "tip": "Start each rep from stillness to avoid swinging your torso."
+  },
+  {
+    "id": "Standing_Military_Press",
+    "slug": "standing-military-press",
+    "name": "Standing military press",
+    "group": "Shoulders",
+    "equipment": "Barbell",
+    "primary": "shoulders",
+    "secondary": ["triceps"],
+    "steps": [
+      "Take the bar from a rack with your hands just outside your shoulders.",
+      "Press from the upper chest until the bar is overhead.",
+      "Bring the bar back down along the same path, making room for it to pass your face."
+    ],
+    "tip": "Keep your knees steady to separate the strict press from a push press."
+  },
+  {
+    "id": "Standing_Alternating_Dumbbell_Press",
+    "slug": "alternating-dumbbell-press",
+    "name": "Alternating dumbbell press",
+    "group": "Shoulders",
+    "equipment": "Dumbbells",
+    "primary": "shoulders",
+    "secondary": ["triceps"],
+    "steps": [
+      "Stand upright with a weight beside each shoulder.",
+      "Press one weight overhead while the other stays at shoulder height.",
+      "Return the first weight under control before starting on the other side."
+    ],
+    "tip": "Keep your shoulders level to avoid leaning away from the working side."
+  },
+  {
+    "id": "Dumbbell_Bicep_Curl",
+    "slug": "dumbbell-biceps-curl",
+    "name": "Dumbbell biceps curl",
+    "group": "Arms",
+    "equipment": "Dumbbells",
+    "primary": "biceps",
+    "secondary": ["forearms"],
+    "steps": [
+      "Stand with a dumbbell in each hand, arms extended and palms facing forward.",
+      "Plant your feet and settle your shoulders before bending your elbows.",
+      "Keep your elbows near your sides. Curl both weights, then lower them slowly."
+    ],
+    "tip": "If your elbows drift forward, pause at the point just before they move."
+  },
+  {
+    "id": "Hammer_Curls",
+    "slug": "hammer-curl",
+    "name": "Hammer curl",
+    "group": "Arms",
+    "equipment": "Dumbbells",
+    "primary": "biceps",
+    "secondary": [],
+    "steps": [
+      "Stand with your thumbs pointing forward and arms beside your torso.",
+      "Keep palms facing in as both weights rise.",
+      "Bend at both elbows to bring the weights towards your shoulders, then lower slowly."
+    ],
+    "tip": "Keep your wrists straight throughout the lift."
+  },
+  {
+    "id": "Barbell_Curl",
+    "slug": "barbell-curl",
+    "name": "Barbell curl",
+    "group": "Arms",
+    "equipment": "Barbell",
+    "primary": "biceps",
+    "secondary": ["forearms"],
+    "steps": [
+      "Stand upright with your palms facing forward and the bar at your thighs.",
+      "Bend at your elbows to lift the bar, then extend your arms under control.",
+      "Curl with a shoulder-width grip and steady elbows."
+    ],
+    "tip": "Keep your hips still as the bar passes your waist."
+  },
+  {
+    "id": "Dips_-_Triceps_Version",
+    "slug": "triceps-dip",
+    "name": "Triceps dip",
+    "group": "Arms",
+    "equipment": "Parallel bars",
+    "primary": "triceps",
+    "secondary": ["chest", "shoulders"],
+    "steps": [
+      "Grip the bars with your palms facing in and support yourself above them.",
+      "Steady your legs and keep your shoulders down before starting the first descent.",
+      "Keep your torso upright. Bend your elbows back to lower between the bars, then press up."
+    ],
+    "tip": "Use a comfortable depth you can reverse without bouncing."
+  },
+  {
+    "id": "Close-Grip_Barbell_Bench_Press",
+    "slug": "close-grip-bench-press",
+    "name": "Close-grip bench press",
+    "group": "Arms",
+    "equipment": "Barbell and flat bench",
+    "primary": "triceps",
+    "secondary": ["chest", "shoulders"],
+    "steps": [
+      "Lie on a flat bench with your feet planted. Take a grip around shoulder width.",
+      "Unrack the bar over your shoulders. Keep your elbows close to your sides as you lower it to your chest.",
+      "Push through both hands to bring the bar back over your shoulders."
+    ],
+    "tip": "Keep the wrists over the elbows. A close grip still leaves space between your hands."
+  }
+]

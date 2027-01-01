@@ -43,6 +43,9 @@ export default $config({
         output: "out",
       },
       domain: domainConfig,
+      environment: {
+        NEXT_PUBLIC_EXERCISE_MANIFEST: process.env.NEXT_PUBLIC_EXERCISE_MANIFEST ?? "",
+      },
       edge: { viewerRequest: { injection: readFileSync("viewer-request.txt", "utf8") } },
       assets: {
         // Hashed Next.js chunks — immutable, cache forever
@@ -51,10 +54,10 @@ export default $config({
             files: "_next/static/**",
             cacheControl: "public,max-age=31536000,immutable",
           },
-          // Images — long cache, revalidate on deploy
+          // Use a new filename when replacing a cached image
           {
             files: ["images/**", "*.png"],
-            cacheControl: "public,max-age=2592000,s-maxage=31536000",
+            cacheControl: "public,max-age=31536000,s-maxage=31536000",
           },
           // Web manifest + robots
           {

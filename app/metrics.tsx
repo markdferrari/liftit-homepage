@@ -14,12 +14,19 @@ export function count(
   )
     return;
   const path = window.location.pathname;
-  const page =
-    path === "/"
-      ? "home"
-      : path === "/tools"
-        ? "tools"
-        : tools.find((tool) => path === "/tools/" + tool.slug)?.slug;
+  const page = [
+    "/exercises",
+    "/install",
+    "/progressive-overload-tracker",
+  ].includes(path)
+    ? path.slice(1)
+    : path.startsWith("/exercises/")
+      ? "exercise-guide"
+      : path === "/"
+        ? "home"
+        : path === "/tools"
+          ? "tools"
+          : tools.find((tool) => path === "/tools/" + tool.slug)?.slug;
   if (!page || process.env.NODE_ENV !== "production") return;
   void fetch(`/_events/${action}/${page}`, {
     cache: "no-store",
