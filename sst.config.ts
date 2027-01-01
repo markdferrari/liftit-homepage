@@ -22,6 +22,7 @@ export default $config({
     };
   },
   async run() {
+    const { readFileSync } = await import("node:fs");
     const certificateArn =
       "arn:aws:acm:us-east-1:150479998935:certificate/32dc0b94-fe72-4110-aced-96e6ae794e58";
 
@@ -42,6 +43,7 @@ export default $config({
         output: "out",
       },
       domain: domainConfig,
+      edge: { viewerRequest: { injection: readFileSync("viewer-request.txt", "utf8") } },
       assets: {
         // Hashed Next.js chunks — immutable, cache forever
         fileOptions: [

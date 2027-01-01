@@ -1,11 +1,8 @@
-import type { Metadata } from "next";
+import { pageMeta } from "../site";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 
-export const metadata: Metadata = {
-  title: "Terms of Service — LiftIt.fit",
-  description: "Terms of Service for LiftIt.fit",
-};
+export const metadata = pageMeta("/terms", "Terms of Service — LiftIt.fit", "Terms of Service for LiftIt.fit");
 
 const LAST_UPDATED = "2 March 2026";
 const CONTACT_EMAIL = "support@liftit.fit";

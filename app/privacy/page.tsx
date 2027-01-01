@@ -1,13 +1,10 @@
-import type { Metadata } from "next";
+import { pageMeta } from "../site";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy — LiftIt.fit",
-  description: "Privacy Policy for LiftIt.fit",
-};
+export const metadata = pageMeta("/privacy", "Privacy Policy — LiftIt.fit", "Privacy Policy for LiftIt.fit");
 
-const LAST_UPDATED = "2 March 2026";
+const LAST_UPDATED = "1 January 2027";
 const CONTACT_EMAIL = "support@liftit.fit";
 
 export default function PrivacyPage() {
@@ -76,6 +73,13 @@ export default function PrivacyPage() {
             <p className="mt-3">
               Beyond these two fields, your workout data (exercises, sets, reps,
               volume, etc.) is stored solely to power the features of the app.
+            </p>
+            <p className="mt-3">
+              On our public website we count page views, calculator submissions
+              and clicks to open the app. These counts use the page and action
+              name. We don’t include your calculator entries or use tracking
+              cookies for these counts. You can opt out with your browser’s
+              Do Not Track or Global Privacy Control setting.
             </p>
           </section>
 

@@ -1,3 +1,42 @@
+# Agent working agreements
+
+## Branch and commit safety
+
+- Never commit directly to `main`, `master`, or the repository's default/protected branch. No exceptions for small changes, documentation, hotfixes, or automated updates.
+- Before editing, inspect the repository root, current branch and working-tree status. Create or use a task-specific feature branch; if on a protected branch or detached HEAD, create a branch first. Preserve existing uncommitted work.
+- Recheck the branch immediately before every commit. If branch safety cannot be established, stop.
+- Never push directly to a protected branch, including through an explicit refspec. Submit changes through a pull request; do not merge, bypass protection, or force-push without explicit authorization.
+- Commit or push only when the user requests it. Use conventional commit messages and stage only task-related files. Never reset, discard or stash someone else's work without permission.
+
+## Test-driven development
+
+1. Before implementing any new or changed executable behavior, write a focused automated test describing the expected result. For bugs, reproduce the defect in a regression test first.
+2. Run the test and confirm it fails for the intended missing behavior, not because of a syntax error, broken fixture or unavailable dependency. Record the command and failure.
+3. Make the smallest implementation change that passes the test.
+4. Run the test again, then refactor while keeping tests green. Run the relevant wider tests, lint and type checks before handing off.
+
+- Do not implement first and add tests afterward. Do not weaken, skip or delete valid tests to make a change pass.
+- If a test harness is missing, establish the smallest appropriate harness first. If a meaningful failing test cannot be run, explain the blocker and ask before implementing executable behavior.
+- For behavior-preserving refactors, first establish characterization coverage and verify it detects the regression being guarded against; keep that coverage green throughout the refactor.
+- Documentation-only edits do not need artificial behavior tests. Validate their content and links instead. Configuration, dependency and infrastructure changes that affect behavior still require an appropriate regression or validation test.
+- Keep tests deterministic and isolated from production data, credentials and paid services. Never claim an unrun test passed.
+
+## Code clarity and comments
+
+- Avoid verbose code comments unless necessary to explain non-obvious intent, security constraints, invariants or external limitations.
+- Prefer clear names and small functions over explanatory paragraphs. Comments should explain why, not narrate what the code plainly does.
+- Keep necessary comments accurate and concise. Preserve license notices, required tool directives and valuable API documentation.
+- Do not leave commented-out code, debugging output or change-history essays. Put lengthy design explanations in documentation or the pull request.
+
+## Scope, safety and handoff
+
+- Read project-specific instructions and relevant documentation before changing code. Keep changes within the requested project and task; avoid unrelated cleanup.
+- Preserve existing conventions and package managers. Do not introduce dependencies, broad architectural changes or production migrations without the appropriate task scope.
+- Validate inputs and authorization on the server; protect secrets and personal data in code, tests and logs.
+- Do not deploy, alter remote settings, delete data or run production migrations without explicit authorization.
+- Report what changed, the failing-then-passing test evidence, remaining checks and any unresolved risks. Keep the handoff concise.
+
+## Project-specific instructions
 
 - This is a Progressive Web App - always ensure we are treating mobile devices/app usage as the primary considerations
 - Always use conventional commits
