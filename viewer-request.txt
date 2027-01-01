@@ -1,12 +1,13 @@
 const req = event.request;
 if (req.headers.host.value === "liftit.fit") {
   const pairs = [];
-  for (const key of Object.keys(req.querystring)) {
+  Object.keys(req.querystring).forEach(function (key) {
     const item = req.querystring[key];
-    for (const param of item.multiValue || [item]) {
+    const values = item.multiValue || [item];
+    values.forEach(function (param) {
       pairs.push(key + "=" + param.value);
-    }
-  }
+    });
+  });
   const url = "https://www.liftit.fit" + req.uri + (pairs.length ? "?" + pairs.join("&") : "");
   return { statusCode: 301, headers: { location: { value: url } } };
 }
@@ -17,4 +18,9 @@ if (req.uri.startsWith("/_events/")) {
     console.log("liftit " + name);
   }
   return { statusCode: 204, headers: { "cache-control": { value: "no-store" } } };
+}
+
+// SST treats nested routes as directories, but Next exports these pages as slug.html.
+if (/^\/(exercises|tools)\/[a-z0-9-]+\/?$/.test(req.uri)) {
+  req.uri = req.uri.replace(/\/$/, "") + ".html";
 }
