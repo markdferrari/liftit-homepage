@@ -44,7 +44,8 @@ export default $config({
       },
       domain: domainConfig,
       environment: {
-        NEXT_PUBLIC_EXERCISE_MANIFEST: process.env.NEXT_PUBLIC_EXERCISE_MANIFEST ?? "",
+        NEXT_PUBLIC_EXERCISE_MANIFEST: process.env.NEXT_PUBLIC_EXERCISE_MANIFEST ??
+          ($app.stage === "production" ? "https://cdn.liftit.fit/exercises/current.json" : ""),
       },
       edge: { viewerRequest: { injection: readFileSync("viewer-request.txt", "utf8") } },
       assets: {
