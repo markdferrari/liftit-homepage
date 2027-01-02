@@ -98,8 +98,15 @@ printed manifest key. Restart `yarn dev` and open
 allowed only in development on this computer. The site still serves the
 text guides without a manifest.
 
-For production, set the same HTTPS CloudFront manifest URL in the website
-and app builds. See the shared infrastructure runbook in the AWS repository
-at `media/README.md`. Verify the posters, video range responses and both sites
-before switching releases. The website counts visits to individual guides
+Production SST builds default to the [shared manifest](https://cdn.liftit.fit/exercises/current.json).
+Publish approved pairs from the app using the AWS repository's `media/README.md`
+runbook. The live map has a 60-second cache lifetime. New pages and foreground
+refreshes after five minutes pick up changes without a rebuild. Posters and
+clips use content-specific URLs and a one-year lifetime. Keep them outside Git
+and the static export.
+
+To pin a build, set `NEXT_PUBLIC_EXERCISE_MANIFEST` to the complete HTTPS
+snapshot URL under `https://cdn.liftit.fit/exercises/releases/`. An explicit
+empty string disables media. Check guide playback, thumbnails and video range
+responses after enabling it. The website counts visits to individual guides
 under one generic label and does not send exercise names to the event endpoint.
